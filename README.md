@@ -30,9 +30,13 @@ Repository to experiment and learn new things about Docker.
 # PrestaShop
 
 ### Se ha creado un nuevo dominio de NoIp.
-![NoIp](../docker-compose-playground/prestashop/images/dominioNoIp.png)
+![NoIp](prestashop/images/dominioNoIp.png)
 
 ### Se modifica el archivo .env, añadiendo el nuevo dominio en el campo DOMAIN.
-![env](../docker-compose-playground/prestashop/images/envModificado.png)
+![env](prestashop/images/envModificado.png)
 
-#### Respecto a docker-compose.yml: .  
+Respecto a docker-compose.yml: Contiene el servicio HTTPS-PORTAL, con el dominio http://prestashop:80.  
+![portal](prestashop/images/httpPortal.png)
+
+Dentro del dominio se inicia la instalación de PrestaShop, y se introducen los siguientes datos de la cuenta, y la contraseña de la tienda (#Popi0313):
+![datos](prestashop/images/datosCuenta.png)
