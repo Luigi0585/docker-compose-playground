@@ -47,9 +47,8 @@ Al configurar la conexión a la base de datos, se usa el usuario ps_user y la co
 Se espera a que el proceso de instalación termine:
 ![instalacion](prestashop/images/instalacion.png)
 
-Y por último, se termina la instalación:
+Se termina la instalación:
 ![instalacionTerminada](prestashop/images/instalacionTerminada.png)
 
-NOTA: No puedo acceder a la tienda debido a la carpeta install. Debo eliminarla.
-
-Enlace de la tienda: https://tiendagenerica.hopto.org/install/index.php 
+Por último, se entra a la página:
+![vistaPagina](prestashop/images/vistaPagina.png)
