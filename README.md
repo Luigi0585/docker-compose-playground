@@ -40,3 +40,12 @@ Respecto a docker-compose.yml: Contiene el servicio HTTPS-PORTAL, con el dominio
 
 Dentro del dominio se inicia la instalación de PrestaShop, y se introducen los siguientes datos de la cuenta, y la contraseña de la tienda (#Popi0313):
 ![datos](prestashop/images/datosCuenta.png)
+
+Al configurar la conexión a la base de datos, se usa el usuario ps_user y la contraseña ps_password, ambos procedentes de los campos MYSQL_USER y MYSQL_PASSWORD del archivo .env:
+![conexion](prestashop/images/conexion.png)
+
+Se espera a que el proceso de instalación termine:
+![instalacion](prestashop/images/instalacion.png)
+
+Y por último, se termina la instalación:
+![instalacionTerminada](prestashop/images/instalacionTerminada.png)
