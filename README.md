@@ -49,3 +49,7 @@ Se espera a que el proceso de instalación termine:
 
 Y por último, se termina la instalación:
 ![instalacionTerminada](prestashop/images/instalacionTerminada.png)
+
+NOTA: No puedo acceder a la tienda debido a la carpeta install. Debo eliminarla.
+
+Enlace de la tienda: https://tiendagenerica.hopto.org/install/index.php 
