@@ -30,9 +30,9 @@ Repository to experiment and learn new things about Docker.
 # PrestaShop
 
 ### Se ha creado un nuevo dominio de NoIp.
-![NoIp](images/dominioNoIp.png)
+![NoIp](../docker-compose-playground/prestashop/images/dominioNoIp.png)
 
 ### Se modifica el archivo .env, añadiendo el nuevo dominio en el campo DOMAIN.
-![env](images/envModificado.png)
+![env](../docker-compose-playground/prestashop/images/envModificado.png)
 
 #### Respecto a docker-compose.yml: .  
